@@ -23,3 +23,6 @@ env/
 .vscode/
 .DS_Store
 Thumbs.db
+# Test and experiment artifacts
+.pytest_cache/
+.coverage
